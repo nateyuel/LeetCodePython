@@ -244,6 +244,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3871-count-commas-in-range-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/nateyuel/LeetCodePython/tree/main/3894-traffic-signal-color/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -266,6 +267,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3838-weighted-word-mapping](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/nateyuel/LeetCodePython/tree/main/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3921-score-validator) |
 ## String
 | Problem Name | Difficulty |
@@ -385,6 +387,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3838-weighted-word-mapping](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3838-weighted-word-mapping) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/nateyuel/LeetCodePython/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/nateyuel/LeetCodePython/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nateyuel/LeetCodePython/tree/main/3894-traffic-signal-color/) | Easy |
 | [3921-score-validator](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3921-score-validator) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/nateyuel/LeetCodePython/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4006-count-valid-prefixes](https://github.com/nateyuel/LeetCodePython/tree/main/4006-count-valid-prefixes/) | Easy |

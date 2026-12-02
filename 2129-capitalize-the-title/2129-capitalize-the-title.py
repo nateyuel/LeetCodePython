@@ -7,5 +7,5 @@ class Solution:
                 words[idx] = word.lower()
             else:
                 words[idx] = word.capitalize()
-        
+
         return " ".join(words)

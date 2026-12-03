@@ -233,6 +233,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
+| [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/nateyuel/LeetCodePython/tree/main/3602-hexadecimal-and-hexatrigesimal-conversion/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3700-number-of-zigzag-arrays-ii) |
@@ -386,6 +387,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3501-maximize-active-section-with-trade-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/nateyuel/LeetCodePython/tree/main/3602-hexadecimal-and-hexatrigesimal-conversion/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3614-process-string-with-special-operations-ii) |
 | [3692-majority-frequency-characters](https://github.com/nateyuel/LeetCodePython/tree/main/3692-majority-frequency-characters/) | Easy |

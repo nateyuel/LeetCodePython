@@ -115,6 +115,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3546-equal-sum-grid-partition-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3546-equal-sum-grid-partition-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
+| [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/nateyuel/LeetCodePython/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3620-network-recovery-pathways) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
@@ -391,6 +392,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/nateyuel/LeetCodePython/tree/main/3602-hexadecimal-and-hexatrigesimal-conversion/) | Easy |
+| [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3612-process-string-with-special-operations-i) |
 | [3614-process-string-with-special-operations-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3614-process-string-with-special-operations-ii) |
 | [3692-majority-frequency-characters](https://github.com/nateyuel/LeetCodePython/tree/main/3692-majority-frequency-characters/) | Easy |
@@ -459,6 +461,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3483-unique-3-digit-even-numbers](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3483-unique-3-digit-even-numbers) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3692-majority-frequency-characters](https://github.com/nateyuel/LeetCodePython/tree/main/3692-majority-frequency-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3731-find-missing-elements) |
@@ -494,6 +497,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3536-maximum-product-of-two-digits](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3536-maximum-product-of-two-digits) |
+| [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3661-maximum-walls-destroyed-by-robots](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3661-maximum-walls-destroyed-by-robots) |

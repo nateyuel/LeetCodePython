@@ -4,8 +4,8 @@ class Solution:
         temp = ""
 
         for ch in word:
-            if ch.isnumeric(): 
-                temp += ch 
+            if ch.isnumeric():
+                temp += ch
             else:
                 if temp:
                     result.add(int(temp))
@@ -15,4 +15,4 @@ class Solution:
         if temp:
             result.add(int(temp))
 
-        return len(result) 
+        return len(result)

@@ -7,5 +7,5 @@ class Solution:
                 stack.pop()
             else:
                 stack.append(ch)
-        
+
         return "".join(stack)

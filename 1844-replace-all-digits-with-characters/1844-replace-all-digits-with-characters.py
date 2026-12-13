@@ -6,6 +6,6 @@ class Solution:
             if idx % 2 == 0:
                 result += ch
             else:
-                result += chr(ord(s[idx-1]) + int(ch))
-        
-        return result 
+                result += chr(ord(s[idx - 1]) + int(ch))
+
+        return result

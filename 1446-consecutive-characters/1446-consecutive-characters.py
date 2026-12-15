@@ -10,7 +10,7 @@ class Solution:
             else:
                 result = max(result, curr)
                 curr = 1
-        
+
         result = max(result, curr)
 
-        return result 
+        return result

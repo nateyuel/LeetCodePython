@@ -397,6 +397,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3501-maximize-active-section-with-trade-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/nateyuel/LeetCodePython/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3602-hexadecimal-and-hexatrigesimal-conversion](https://github.com/nateyuel/LeetCodePython/tree/main/3602-hexadecimal-and-hexatrigesimal-conversion/) | Easy |
 | [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3612-process-string-with-special-operations-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3612-process-string-with-special-operations-i) |
@@ -469,6 +470,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3483-unique-3-digit-even-numbers](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3483-unique-3-digit-even-numbers) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3532-path-existence-queries-in-a-graph-i) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/nateyuel/LeetCodePython/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3606-coupon-code-validator](https://github.com/nateyuel/LeetCodePython/tree/main/3606-coupon-code-validator/) | Easy |
 | [3692-majority-frequency-characters](https://github.com/nateyuel/LeetCodePython/tree/main/3692-majority-frequency-characters/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -621,6 +623,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3312-sorted-gcd-pair-queries](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3312-sorted-gcd-pair-queries) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/nateyuel/LeetCodePython/tree/main/3438-find-valid-pair-of-adjacent-digits-in-string/) | Easy |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/nateyuel/LeetCodePython/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3692-majority-frequency-characters](https://github.com/nateyuel/LeetCodePython/tree/main/3692-majority-frequency-characters/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [4006-count-valid-prefixes](https://github.com/nateyuel/LeetCodePython/tree/main/4006-count-valid-prefixes/) | Easy |

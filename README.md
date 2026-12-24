@@ -397,6 +397,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3248-snake-in-matrix](https://github.com/nateyuel/LeetCodePython/tree/main/3248-snake-in-matrix/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3330-find-the-original-typed-string-i](https://github.com/nateyuel/LeetCodePython/tree/main/3330-find-the-original-typed-string-i/) | Easy |
+| [3340-check-balanced-string](https://github.com/nateyuel/LeetCodePython/tree/main/3340-check-balanced-string/) | Easy |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3438-find-valid-pair-of-adjacent-digits-in-string](https://github.com/nateyuel/LeetCodePython/tree/main/3438-find-valid-pair-of-adjacent-digits-in-string/) | Easy |
 | [3456-find-special-substring-of-length-k](https://github.com/nateyuel/LeetCodePython/tree/main/3456-find-special-substring-of-length-k/) | Easy |

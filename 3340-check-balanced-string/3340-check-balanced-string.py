@@ -8,5 +8,5 @@ class Solution:
                 odd_sum += int(digit)
             else:
                 even_sum += int(digit)
-        
+
         return even_sum == odd_sum

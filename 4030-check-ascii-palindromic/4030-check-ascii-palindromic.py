@@ -4,7 +4,7 @@ class Solution:
 
         for ch in s:
             ascii_val = ord(ch)
-            binr += format(ascii_val, '08b')
+            binr += format(ascii_val, "08b")
 
         i, j = 0, len(binr) - 1
 

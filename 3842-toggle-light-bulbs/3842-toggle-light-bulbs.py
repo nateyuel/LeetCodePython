@@ -6,7 +6,6 @@ class Solution:
         for bulb, freq in counter.items():
             if freq % 2 == 1:
                 result.append(bulb)
-            
+
         result.sort()
         return result
-            

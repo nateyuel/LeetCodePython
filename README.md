@@ -273,6 +273,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [2751-robot-collisions](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/2751-robot-collisions) |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/nateyuel/LeetCodePython/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3248-snake-in-matrix](https://github.com/nateyuel/LeetCodePython/tree/main/3248-snake-in-matrix/) | Easy |
 | [3360-stone-removal-game](https://github.com/nateyuel/LeetCodePython/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3498-reverse-degree-of-a-string) |
@@ -395,6 +396,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3120-count-the-number-of-special-characters-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3121-count-the-number-of-special-characters-ii) |
 | [3136-valid-word](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3136-valid-word) |
+| [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/nateyuel/LeetCodePython/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/nateyuel/LeetCodePython/tree/main/3216-lexicographically-smallest-string-after-a-swap/) | Easy |
 | [3248-snake-in-matrix](https://github.com/nateyuel/LeetCodePython/tree/main/3248-snake-in-matrix/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |

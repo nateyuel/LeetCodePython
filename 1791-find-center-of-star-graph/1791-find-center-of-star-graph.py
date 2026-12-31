@@ -1,12 +1,12 @@
 class Solution:
     def findCenter(self, edges: list[list[int]]) -> int:
-        degree = {}
+        deg = {}
 
         for edge in edges:
-            degree[edge[0]] = degree.get(edge[0], 0) + 1
-            degree[edge[1]] = degree.get(edge[1], 0) + 1
+            deg[edge[0]] = deg.get(edge[0], 0) + 1
+            deg[edge[1]] = deg.get(edge[1], 0) + 1
 
-        for node, count in degree.items():
+        for node, count in deg.items():
             if count == len(edges):
                 return node
 

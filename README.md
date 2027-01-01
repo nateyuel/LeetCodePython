@@ -229,6 +229,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [2409-count-days-spent-together](https://github.com/nateyuel/LeetCodePython/tree/main/2409-count-days-spent-together/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/2946-matrix-similarity-after-cyclic-shifts) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/nateyuel/LeetCodePython/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3312-sorted-gcd-pair-queries](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3312-sorted-gcd-pair-queries) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
@@ -405,6 +406,7 @@ Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
 | [3168-minimum-number-of-chairs-in-a-waiting-room](https://github.com/nateyuel/LeetCodePython/tree/main/3168-minimum-number-of-chairs-in-a-waiting-room/) | Easy |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/nateyuel/LeetCodePython/tree/main/3216-lexicographically-smallest-string-after-a-swap/) | Easy |
 | [3248-snake-in-matrix](https://github.com/nateyuel/LeetCodePython/tree/main/3248-snake-in-matrix/) | Easy |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/nateyuel/LeetCodePython/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/natnaeleyuel/leetcode_python_solution_v2/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3330-find-the-original-typed-string-i](https://github.com/nateyuel/LeetCodePython/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3340-check-balanced-string](https://github.com/nateyuel/LeetCodePython/tree/main/3340-check-balanced-string/) | Easy |
